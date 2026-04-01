@@ -1,0 +1,56 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    overflow-y: hidden;
+}
+.container{
+    height: 100vh;
+    width: 100vw;
+    /* min-height: 750px; */
+    
+    background: #6D6027;  /* fallback for old browsers */
+    background: -webkit-linear-gradient(to right, #D3CBB8, #8a815a);  /* Chrome 10-25, Safari 5.1-6 */
+    background: linear-gradient(to right, #D3CBB8, #978e67); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+}
+.card{
+    height: 60%;
+    width: 20%;
+    background-color: white;
+    margin: auto;
+    border-radius: 10px;
+   box-shadow: 0 0 10px ;
+
+}
+.scanner{
+  margin: auto;
+    height: 60%;
+    width:90%;
+    margin-top: 5%;
+    border-radius: 5%;
+    display:flex;
+    align-items:center;
+    justify-content: center;
+    background-color: blueviolet;
+}
+.scanner img{
+    height: 62%;
+    width: 57%;
+    border-radius: 10px;
+}
+.content h3{
+    font-size: 1.3rem;
+    margin-left:5%;
+    margin-right: 5%;
+    margin-top:4%;
+    
+}
+.content p{
+    margin-top:2%;
+    margin-left:5%;
+    margin-right:5%;
+}
